@@ -2,6 +2,15 @@
 
 Formato: `YYYY-MM-DD | categoría | descripción`
 
+## 2026-12-06
+
+| Categoría | Descripción |
+|-----------|-------------|
+| **Content** | Sección `#ultimo` convertida de breaking news a archivo: pill "EMERGENCIA" → "Especial · Junio 2026", texto del terremoto reescrito en pasado, removidos llamados de urgencia ("¡AYUDA YA!", "Ahora mismo") |
+| **UI** | Hero: fondo cambiado de `terremoto_foto_efe.jpg` a `banner.jpg` (vista de Santa Cruz, 356 KB vs 2.5 MB del PNG); removido CSS de emergencia (barra roja animada, latido, glow rojo) |
+| **SEO** | og:image y twitter:image apuntan a `banner.jpg` (1584x672, image/jpeg) |
+| **Config** | Skill `humanamente` vendorizado en `.devin/skills/` (copiado desde Statetty) |
+
 ## 2026-06-25
 
 | Categoría | Descripción |
