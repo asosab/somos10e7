@@ -6,6 +6,12 @@ Formato: `YYYY-MM-DD | categoría | descripción`
 
 | Categoría | Descripción |
 |-----------|-------------|
+| **Content** | Agregado el especial de donaciones «Desde Bolivia para Venezuela» antes del episodio 8, con descripción desplegable. |
+
+## 2026-12-28
+
+| Categoría | Descripción |
+|-----------|-------------|
 | **Content** | Agregado el episodio 8 «Resiliencia y redes de apoyo» a `videosData.json` con su descripción y fecha de publicación. |
 
 ## 2026-12-28

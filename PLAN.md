@@ -35,6 +35,8 @@
 
 ## Active plan
 
+- **2026-12-28**: Especial «Desde Bolivia para Venezuela» agregado antes del episodio 8, con guía de donaciones desplegable.
+
 - **2026-12-28**: Episodio 8 «Resiliencia y redes de apoyo» agregado a la grilla con su descripción y fecha de publicación.
 - **2026-12-28**: Especial de Navidad 2026 (episodio 9) agregado a la grilla y destacado en `#ultimo`, con su descripción completa. El render reconoce también títulos con «episodio N».
 - **2026-12-06**: Emergencia cerrada — `#ultimo` pasa de breaking news a sección "Noticias" en modo archivo. El especial del terremoto (24-jun-2026) queda como registro en pasado, sin pill roja ni lenguaje de urgencia. Fondo del hero vuelve a imagen positiva (`banner.jpg`, vista de Santa Cruz) y og:image apunta al mismo asset. La sección queda lista para recibir próximas entrevistas/especiales.

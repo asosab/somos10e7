@@ -153,11 +153,19 @@ function formatearFecha(iso) {
 function crearEpisodioCard(entry, esUltimo) {
   const { numero, tituloTematico } = extraerInfoEpisodio(entry.titulo);
   const fecha = formatearFecha(entry.publicado);
+  const esEspecial = entry.tipo === 'especial';
+  const etiqueta = esEspecial ? 'Especial' : 'Episodio ' + numero;
+  const titulo = esEspecial ? entry.titulo : tituloTematico;
+  const descripcion = document.createElement('span');
+  descripcion.textContent = entry.descripcion || '';
+  const detalle = esEspecial && entry.descripcion
+    ? `<details class="episode-description"><summary>Ver descripción</summary><p>${descripcion.innerHTML}</p></details>`
+    : '';
   return `
     <div class="episode-card fade-up">
       <a href="${entry.url}" target="_blank" rel="noopener">
         <div class="episode-thumb">
-          <img src="https://img.youtube.com/vi/${entry.videoId}/mqdefault.jpg" alt="Episodio ${numero}" loading="lazy" />
+          <img src="https://img.youtube.com/vi/${entry.videoId}/mqdefault.jpg" alt="${etiqueta}" loading="lazy" />
           <div class="episode-play-btn">
             <div class="play-icon"><svg width="18" height="18" viewBox="0 0 18 18"><polygon points="5,3 15,9 5,15" fill="white"/></svg></div>
           </div>
@@ -165,11 +173,12 @@ function crearEpisodioCard(entry, esUltimo) {
       </a>
       <div class="episode-info">
         <div class="episode-num">
-          Episodio ${numero}
+          ${etiqueta}
           ${esUltimo ? '<span class="pill" style="font-size:0.6rem;padding:2px 8px;margin-left:6px;">Último</span>' : ''}
         </div>
         <div class="episode-date">${fecha}</div>
-        <div class="episode-title">${tituloTematico}</div>
+        <div class="episode-title">${titulo}</div>
+        ${detalle}
         <a href="${entry.url}" target="_blank" rel="noopener" class="episode-link">
           <span>Ver en YouTube</span> <svg width="10" height="10" viewBox="0 0 10 10"><path d="M1 9L9 1M9 1H3M9 1V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </a>
@@ -179,7 +188,7 @@ function crearEpisodioCard(entry, esUltimo) {
 
 async function renderizarEpisodios() {
   try {
-    const res = await fetch('js/videosData.json');
+    const res = await fetch('js/videosData.json?v=20261228');
     const data = await res.json();
     const grid = document.getElementById('episodiosGrid');
     if (!grid) return;
@@ -188,6 +197,12 @@ async function renderizarEpisodios() {
       v.playlists && v.playlists.some(p => p.titulo === 'Episodios')
     );
     episodios.sort((a, b) => new Date(b.publicado) - new Date(a.publicado));
+    episodios.filter(e => e.antesDeVideoId).forEach(especial => {
+      const destino = episodios.findIndex(e => e.videoId === especial.antesDeVideoId);
+      if (destino < 0) return;
+      episodios.splice(episodios.indexOf(especial), 1);
+      episodios.splice(episodios.findIndex(e => e.videoId === especial.antesDeVideoId), 0, especial);
+    });
 
     grid.innerHTML = episodios.map((e, i) => crearEpisodioCard(e, i === 0)).join('');
 

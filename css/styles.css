@@ -1195,3 +1195,16 @@ footer {
   transition: opacity var(--transicion);
 }
 .orbital-label-link:hover { opacity: 0.75; }
+.episode-description {
+  color: var(--crema);
+  font-size: 0.9rem;
+  margin: 0.75rem 0;
+}
+
+.episode-description summary {
+  cursor: pointer;
+}
+
+.episode-description p {
+  white-space: pre-line;
+}
