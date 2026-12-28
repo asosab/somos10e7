@@ -51,8 +51,15 @@
       "publicado": "2026-06-29",
       "url": "https://www.youtube.com/watch?v=UWodhmC8pdI",
       "tipo": "especial",
-      "antesDeVideoId": "bXLLMEd3A8M",
-      "descripcion": "¡Venezuela nos necesita! 🇻🇪❤️ Guía de donaciones en Suarez Arana 604\n\nEstamos en vivo desde el centro de acopio principal para mostrarte cómo avanza la recolección de ayuda. Tu aporte es fundamental, pero para que sea realmente efectivo, te pedimos seguir estas recomendaciones basadas en las necesidades actuales y la logística de envío:\n\n✅ QUÉ DONAR (Prioridad Alta):\n\nInsumos médicos: Gasas, guantes, alcohol, vendas y material de curación básica.\nCuidado personal: Toallas sanitarias, pañales (todas las tallas), cepillos y pasta dental.\nRopa esencial: Ropa interior NUEVA, medias y sábanas limpias.\nRopa práctica: Calzado deportivo y ropa cómoda (pantalones, licras, poleras).\nMaterial de empaque: Bolsas de consorcio grandes y cinta de embalar (scotch).\n\n❌ QUÉ NO DONAR (Por logística o prioridad baja):\n\nRopa en mal estado: Por favor, asegúrate de que todo esté limpio y funcional.\nRopa muy formal: Evitar tacones, vestidos de fiesta o trajes pesados.\nMedicamentos vencidos: No podemos enviarlos por razones de seguridad sanitaria.\nObjetos frágiles: Vidrios o artículos que puedan romperse en el trayecto.\n\n📍 Punto de acopio: Suarez Arana 604, Santa Cruz de la Sierra. ¡Gracias por compartir este video y ayudarnos a difundir la información correcta! 🙌",
+      "despuesDeVideoId": "bXLLMEd3A8M",
+      "videosAdicionales": [
+        {
+          "videoId": "OWRc3Qvrg-0",
+          "titulo": "Apoyo para Venezuela desde Santa Cruz de la Sierra, Bolivia",
+          "url": "https://www.youtube.com/watch?v=OWRc3Qvrg-0"
+        }
+      ],
+      "descripcion": "Especial de junio de 2026 sobre la movilización solidaria desde Santa Cruz de la Sierra para apoyar a Venezuela tras los terremotos.\n\nLos dos videos recorren el trabajo de los voluntarios en el centro de acopio, entonces ubicado en Suarez Arana 604. Durante la cobertura se destacaron los insumos médicos, productos de cuidado personal, ropa nueva y cómoda y materiales de empaque que se necesitaban para preparar los envíos.\n\nLa dirección y las recomendaciones corresponden a aquella cobertura. Consulta los canales oficiales para conocer los puntos de acopio y las necesidades vigentes.",
       "playlists": [
         {
           "playlistId": "PLBNceXnQumHHEGADAs7f3DhxUOng6LJLS",

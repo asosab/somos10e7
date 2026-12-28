@@ -35,6 +35,8 @@
 
 ## Active plan
 
+- **2026-12-28**: El especial de donaciones reúne ambos videos como registro de junio, ubicado cronológicamente entre los episodios 8 y 9.
+
 - **2026-12-28**: Especial «Desde Bolivia para Venezuela» agregado antes del episodio 8, con guía de donaciones desplegable.
 
 - **2026-12-28**: Episodio 8 «Resiliencia y redes de apoyo» agregado a la grilla con su descripción y fecha de publicación.

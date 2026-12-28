@@ -6,6 +6,12 @@ Formato: `YYYY-MM-DD | categoría | descripción`
 
 | Categoría | Descripción |
 |-----------|-------------|
+| **Content** | Agregado el segundo video al especial de donaciones para Venezuela, entre los episodios 8 y 9 en orden cronológico. La descripción aclara que los datos del acopio corresponden a junio de 2026. |
+
+## 2026-12-28
+
+| Categoría | Descripción |
+|-----------|-------------|
 | **Content** | Agregado el especial de donaciones «Desde Bolivia para Venezuela» antes del episodio 8, con descripción desplegable. |
 
 ## 2026-12-28

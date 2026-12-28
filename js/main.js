@@ -161,6 +161,11 @@ function crearEpisodioCard(entry, esUltimo) {
   const detalle = esEspecial && entry.descripcion
     ? `<details class="episode-description"><summary>Ver descripción</summary><p>${descripcion.innerHTML}</p></details>`
     : '';
+  const adicionales = esEspecial && entry.videosAdicionales
+    ? entry.videosAdicionales.map((video, i) =>
+      `<a href="${video.url}" target="_blank" rel="noopener" class="episode-link" title="${video.titulo}">Ver parte ${i + 2} en YouTube</a>`
+    ).join('')
+    : '';
   return `
     <div class="episode-card fade-up">
       <a href="${entry.url}" target="_blank" rel="noopener">
@@ -180,15 +185,16 @@ function crearEpisodioCard(entry, esUltimo) {
         <div class="episode-title">${titulo}</div>
         ${detalle}
         <a href="${entry.url}" target="_blank" rel="noopener" class="episode-link">
-          <span>Ver en YouTube</span> <svg width="10" height="10" viewBox="0 0 10 10"><path d="M1 9L9 1M9 1H3M9 1V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <span>${adicionales ? 'Ver parte 1 en YouTube' : 'Ver en YouTube'}</span> <svg width="10" height="10" viewBox="0 0 10 10"><path d="M1 9L9 1M9 1H3M9 1V7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </a>
+        ${adicionales}
       </div>
     </div>`;
 }
 
 async function renderizarEpisodios() {
   try {
-    const res = await fetch('js/videosData.json?v=20261228');
+    const res = await fetch('js/videosData.json?v=20261228-2');
     const data = await res.json();
     const grid = document.getElementById('episodiosGrid');
     if (!grid) return;
@@ -197,11 +203,12 @@ async function renderizarEpisodios() {
       v.playlists && v.playlists.some(p => p.titulo === 'Episodios')
     );
     episodios.sort((a, b) => new Date(b.publicado) - new Date(a.publicado));
-    episodios.filter(e => e.antesDeVideoId).forEach(especial => {
-      const destino = episodios.findIndex(e => e.videoId === especial.antesDeVideoId);
+    // La grilla va de más reciente a más antiguo.
+    episodios.filter(e => e.despuesDeVideoId).forEach(especial => {
+      const destino = episodios.findIndex(e => e.videoId === especial.despuesDeVideoId);
       if (destino < 0) return;
       episodios.splice(episodios.indexOf(especial), 1);
-      episodios.splice(episodios.findIndex(e => e.videoId === especial.antesDeVideoId), 0, especial);
+      episodios.splice(episodios.findIndex(e => e.videoId === especial.despuesDeVideoId), 0, especial);
     });
 
     grid.innerHTML = episodios.map((e, i) => crearEpisodioCard(e, i === 0)).join('');
