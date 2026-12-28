@@ -158,7 +158,7 @@ function crearEpisodioCard(entry, esUltimo) {
   const titulo = esEspecial ? entry.titulo : tituloTematico;
   const descripcion = document.createElement('span');
   descripcion.textContent = entry.descripcion || '';
-  const detalle = esEspecial && entry.descripcion
+  const detalle = entry.descripcion
     ? `<details class="episode-description"><summary>Ver descripción</summary><p>${descripcion.innerHTML}</p></details>`
     : '';
   const adicionales = esEspecial && entry.videosAdicionales
@@ -194,7 +194,7 @@ function crearEpisodioCard(entry, esUltimo) {
 
 async function renderizarEpisodios() {
   try {
-    const res = await fetch('js/videosData.json?v=20261228-2');
+    const res = await fetch('js/videosData.json?v=20261228-3');
     const data = await res.json();
     const grid = document.getElementById('episodiosGrid');
     if (!grid) return;

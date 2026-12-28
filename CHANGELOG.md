@@ -6,6 +6,13 @@ Formato: `YYYY-MM-DD | categoría | descripción`
 
 | Categoría | Descripción |
 |-----------|-------------|
+| **Content** | Agregado el episodio 7 «Una de síndrome y odiseas» con su descripción y fecha de publicación. |
+| **UI** | Las tarjetas de episodios muestran la descripción al desplegarla. |
+
+## 2026-12-28
+
+| Categoría | Descripción |
+|-----------|-------------|
 | **Content** | Agregado el segundo video al especial de donaciones para Venezuela, entre los episodios 8 y 9 en orden cronológico. La descripción aclara que los datos del acopio corresponden a junio de 2026. |
 
 ## 2026-12-28
