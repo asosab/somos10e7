@@ -35,5 +35,6 @@
 
 ## Active plan
 
+- **2026-12-28**: Especial de Navidad 2026 (episodio 9) agregado a la grilla y destacado en `#ultimo`, con su descripción completa. El render reconoce también títulos con «episodio N».
 - **2026-12-06**: Emergencia cerrada — `#ultimo` pasa de breaking news a sección "Noticias" en modo archivo. El especial del terremoto (24-jun-2026) queda como registro en pasado, sin pill roja ni lenguaje de urgencia. Fondo del hero vuelve a imagen positiva (`banner.jpg`, vista de Santa Cruz) y og:image apunta al mismo asset. La sección queda lista para recibir próximas entrevistas/especiales.
 - **2026-06-25**: Breaking news section — `#ultimo` reemplazado con video de emergencia (Terremoto en Venezuela, 24-jun-2026). Se agregó barra roja animada, pill "EMERGENCIA", latido en label, borde rojo glow en video-wrapper. Nav y hero CTA actualizados a "Noticias". El episodio más reciente se puede ver en la grilla de #episodios.

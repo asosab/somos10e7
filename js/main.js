@@ -133,7 +133,7 @@ function injectOrbitKeyframes(name, rx, ry) {
 // --- EPISODIOS DINÁMICOS ---
 
 function extraerInfoEpisodio(titulo) {
-  const m = titulo.match(/1x(\d+)[: ]?(.*)/);
+  const m = titulo.match(/(?:1x|episodio\s+)(\d+)[: ]?(.*)/i);
   if (!m) return { numero: null, tituloTematico: titulo };
   const num = parseInt(m[1], 10);
   const tematico = m[2].trim();

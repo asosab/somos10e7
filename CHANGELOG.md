@@ -2,6 +2,13 @@
 
 Formato: `YYYY-MM-DD | categoría | descripción`
 
+## 2026-12-28
+
+| Categoría | Descripción |
+|-----------|-------------|
+| **Content** | Agregado el episodio 9 «Navidad 2026» a `videosData.json` y a `#ultimo` con su descripción completa. |
+| **Fix** | El render de episodios reconoce títulos con «episodio N». |
+
 ## 2026-12-06
 
 | Categoría | Descripción |
